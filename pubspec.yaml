@@ -1,0 +1,67 @@
+name: lifedrop
+
+description: "LifeDrop - Blood Donation and Emergency Blood Request App"
+
+version: 1.0.1+1
+
+publish_to: 'none'
+
+flutter:
+  uses-material-design: true
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^2.0.0
+
+  # Firebase & Authentication
+  firebase_core: ^5.3.0
+  firebase_auth: ^7.2.0
+  google_sign_in: ^6.3.0
+  cloud_firestore: ^7.3.0
+  firebase_messaging: ^17.2.0
+  firebase_app_check: ^0.5.3
+  cloud_functions: ^7.2.0
+
+  # Local Notifications
+  flutter_local_notifications: ^23.2.0
+
+  # Google Maps
+  google_maps_flutter: ^2.12.2
+
+  # GPS Location
+  geolocator: ^14.0.1
+
+  # State Management
+  provider: ^6.1.5
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # Date & Time
+  intl: ^0.20.2
+
+  # Phone Call / URL Launcher
+  url_launcher: ^6.3.1
+
+  # Reports & Export
+  csv: ^8.1.0
+  path_provider: ^2.1.5
+  permission_handler: ^13.1.1
+  share_plus: ^13.3.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  shared_preferences: ^2.5.3
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4

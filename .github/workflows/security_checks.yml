@@ -1,0 +1,65 @@
+name: LifeDrop Security & Quality CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  schedule:
+    # Run every Monday at 02:00 UTC to catch newly disclosed dependency vulnerabilities
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  flutter-analyze-and-test:
+    name: Flutter Analyze & Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Run static analysis
+        run: flutter analyze --no-fatal-infos
+
+      - name: Check for outdated packages
+        run: flutter pub outdated || true
+
+      - name: Run Flutter tests
+        run: flutter test
+
+  firestore-rules-and-secrets-guard:
+    name: Firestore Rules & Secrets Guard
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Firestore rules for overly permissive access
+        run: |
+          if grep -Eq "allow\s+(read|write|read,\s*write)\s*:\s*if\s+true\s*;" firestore.rules; then
+            echo "ERROR: Overly permissive 'if true' rule detected in firestore.rules!"
+            exit 1
+          fi
+          echo "Firestore rules passed permissive-access check."
+
+      - name: Check for accidentally committed signing secrets
+        run: |
+          FORBIDDEN=$(find . -maxdepth 4 \( -name "*.jks" -o -name "*.keystore" -o -name "key.properties" -o -name "*.p12" \) -not -path "./.git/*")
+          if [ -n "$FORBIDDEN" ]; then
+            echo "ERROR: Signing secret file found in repository:"
+            echo "$FORBIDDEN"
+            exit 1
+          fi
+          echo "No signing secrets committed."

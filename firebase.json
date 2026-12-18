@@ -1,0 +1,46 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "lifedrop-bloodbank",
+          "appId": "1:144058329621:android:02fb310e0e6bbaa05dfc1c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "lifedrop-bloodbank",
+          "configurations": {
+            "android": "1:144058329621:android:02fb310e0e6bbaa05dfc1c",
+            "ios": "1:144058329621:ios:1e3637a89d4061135dfc1c",
+            "macos": "1:144058329621:ios:1e3637a89d4061135dfc1c",
+            "web": "1:144058329621:web:ba46f844e9f9cca95dfc1c",
+            "windows": "1:144058329621:web:fe1c05b8f43d22ac5dfc1c"
+          }
+        }
+      }
+    }
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs22"
+  },
+  "emulators": {
+    "functions": {
+      "port": 5001
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4000
+    },
+    "singleProjectMode": true,
+    "firestore": {
+      "port": 8080
+    }
+  }
+}

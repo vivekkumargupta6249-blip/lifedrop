@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "144058329621",
+    "project_id": "lifedrop-bloodbank",
+    "storage_bucket": "lifedrop-bloodbank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144058329621:android:02fb310e0e6bbaa05dfc1c",
+        "android_client_info": {
+          "package_name": "com.example.lifedrop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "144058329621-e82gau2atqbt66qmap6fthet2510d5qn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lifedrop",
+            "certificate_hash": "ef7b2ba882ddd5c74b02bbb94cf2929c23cf2177"
+          }
+        },
+        {
+          "client_id": "144058329621-ho8mqgrpiqjo137opk0rped7bcg4nl8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkLXTOONnnO1JKG8tGO8EStmUBw8W3Yvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "144058329621-ho8mqgrpiqjo137opk0rped7bcg4nl8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "144058329621-vsb1de2li35aaf4ioqd3i6f5oj5d4nkv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifedrop"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144058329621:android:c6a7c1ca3fca9e885dfc1c",
+        "android_client_info": {
+          "package_name": "com.lifedrop.apk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "144058329621-ho8mqgrpiqjo137opk0rped7bcg4nl8n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkLXTOONnnO1JKG8tGO8EStmUBw8W3Yvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "144058329621-ho8mqgrpiqjo137opk0rped7bcg4nl8n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "144058329621-vsb1de2li35aaf4ioqd3i6f5oj5d4nkv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifedrop"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
